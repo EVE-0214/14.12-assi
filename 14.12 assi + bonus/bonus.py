@@ -54,16 +54,21 @@ class Library:
     # Add books to library
     def add_book(self, book):
         self.books.append(book)
-        print(book.title, "has been added to the library.")
-
+        
     # Display available books
     def display_available_books(self):
         print("\nAvailable Books")
         print("----------------")
 
+        found = False
+
         for book in self.books:
             if not book.is_borrowed:
                 print(book.title, "-", book.author)
+                found = True
+
+        if not found:
+            print("No available books.")
 
     # Search book by title
     def search_book(self, title):
@@ -85,38 +90,17 @@ book3 = Book("Java Programming", "Eric")
 # Create Library object
 library = Library()
 
+
 # Add books to library
-print("\nAdding Books...")
 library.add_book(book1)
 library.add_book(book2)
 library.add_book(book3)
 
 
-# Display book information
-book1.display_info()
-
-
-# Borrow book
-print("\nBorrowing book...")
-book1.borrow_book()
-
-
-# Try borrowing the same book again
-book1.borrow_book()
-
-
-# Return book
-print("\nReturning book...")
-book1.return_book()
-
-
-# Try returning the book again
-book1.return_book()
-
-
-# Display all available books
+# Display available books
 library.display_available_books()
 
 
 # Search book by title
-library.search_book("C++ Programming")
+search_title = input("\nEnter book title to search: ")
+library.search_book(search_title)
