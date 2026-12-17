@@ -1,0 +1,2 @@
+student=["bo bo","ko ko","po po"]
+print(student)
