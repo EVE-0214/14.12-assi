@@ -77,9 +77,9 @@ class Library:
 
 
 # Create three book objects
-book1 = Book("Python Basics", "John Smith")
-book2 = Book("C++ Programming", "David Lee")
-book3 = Book("Java Programming", "Mary Brown")
+book1 = Book("Python Basics", "Mg Mg")
+book2 = Book("C++ Programming", "Bo Bo")
+book3 = Book("Java Programming", "Ma Ma")
 
 
 # Create Library object
