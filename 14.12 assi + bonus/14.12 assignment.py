@@ -40,9 +40,9 @@ class Book:
 
 
 # Create three book objects
-book1 = Book("Python Basics", "John Smith")
-book2 = Book("C++ Programming", "David Lee")
-book3 = Book("Java Programming", "Mary Brown")
+book1 = Book("Python Basics", "mg mg")
+book2 = Book("C++ Programming", "Bo Bo")
+book3 = Book("Java Programming", "Ma Ma")
 
 
 # Display book information
