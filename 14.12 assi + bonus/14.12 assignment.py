@@ -40,7 +40,7 @@ class Book:
 
 
 # Create three book objects
-book1 = Book("Python Basics", "mg mg")
+book1 = Book("Python Basics", "Mg Mg")
 book2 = Book("C++ Programming", "Bo Bo")
 book3 = Book("Java Programming", "Ma Ma")
 
