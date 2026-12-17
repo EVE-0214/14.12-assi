@@ -5,7 +5,7 @@
 class Book:
 
     # Constructor
-    def init(self, title, author):
+    def __init__(self, title, author):
         self.title = title
         self.author = author
         self.__is_borrowed = False
@@ -48,7 +48,7 @@ class Book:
 class Library:
 
     # Constructor
-    def init(self):
+    def __init__(self):
         self.books = []
 
     # Add books to library
